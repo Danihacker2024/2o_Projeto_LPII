@@ -1,0 +1,31 @@
+import styled from 'styled-components'
+
+export const Container = styled.div`
+    width: 300px;
+    height: 100px;
+    background-color: #C0C0C0;
+    padding: 10px;
+    cursor: pointer;
+
+    display: flex;
+
+    border-radius: 5px;
+    flex-direction: column;
+    justify-content space-around;
+
+    img{
+        width:25px;
+        height: 25px;
+    }
+
+    span{
+        color: #FFF;
+        font-weight: bold;
+        align-self:flex-end;
+        font-size: 18px;
+    }
+
+    &:hover{
+        background-color: #22B14C;
+    }
+`
