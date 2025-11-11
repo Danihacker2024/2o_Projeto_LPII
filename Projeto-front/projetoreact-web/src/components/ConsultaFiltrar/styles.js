@@ -3,7 +3,7 @@ import styled from 'styled-components'
 export const Container = styled.div`
     width: 300px;
     height: 100px;
-    background-color: #C0C0C0;
+    background-color: ${prop=>prop.ativo ? '#22B14C' : '#C0C0C0'};
     padding: 10px;
     cursor: pointer;
 

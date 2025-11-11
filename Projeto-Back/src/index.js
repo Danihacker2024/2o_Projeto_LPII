@@ -1,7 +1,7 @@
 const express = require('express');
 
 const api = express();
-
+api.use(cors())
 //para a api saber que estamos recebendo e devolvendo informações json
 api.use(express.json());
 
@@ -12,6 +12,6 @@ api.get('/teste', (req, resp) =>{
     resp.send('Testando API');
 });
 
-api.listen(3000, () => {
+api.listen(5000, () => {
     console.log("API online");
 });

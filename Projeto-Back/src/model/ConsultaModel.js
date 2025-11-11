@@ -12,7 +12,7 @@ const consultaSchema = new Schema({
     paciente:{type: String, required: true},
     descricao:{type: String, required: true},
     //data no mongo por padrão dia mes ano hora min seg mils.
-    data:{type: Date, required: true},
+    //data:{type: Date, required: true},
     termino:{type: Boolean, default: false},
     criada:{type: Date, default: Date.now()}
 })
